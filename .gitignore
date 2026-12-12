@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# Jupyter
+.ipynb_checkpoints/
+
 # Python
 __pycache__/
 *.py[cod]
