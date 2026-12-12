@@ -9,4 +9,4 @@ model = ChatGoogleGenerativeAI(
 
 response = model.invoke("Who is prime minister or Bharat?")
 
-print(response.content)
+print(response.text)
